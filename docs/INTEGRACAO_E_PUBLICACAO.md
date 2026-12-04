@@ -4,7 +4,15 @@
 
 Alpha 01 em desenvolvimento. A data de 06/12/2026 é uma previsão experimental condicionada aos testes e à autorização do fundador. Nenhum build interno, salvamento ou fonte da Unity pertence a este repositório.
 
-## Hospedagem
+## Contagem regressiva
+
+O fundador definiu **domingo, 06/12/2026, às 14h de Brasília** para a contagem da Alpha 01. A configuração fica em `dist/releases.json`, campo `scheduled_launch_at`: `2026-12-06T14:00:00-03:00`, equivalente a 17h UTC. O offset explícito mantém o mesmo instante para visitantes de outros fusos.
+
+`dist/countdown.mjs` calcula dias, horas, minutos e segundos a partir do relógio do visitante. A faixa na página e a seção de download informam o horário. Ao zerar, os números permanecem em zero e a mensagem muda para “Aguardando liberação oficial”; nenhum arquivo é liberado automaticamente. Sem JavaScript ou em falha de rede, a data e o horário continuam visíveis.
+
+Se o fundador alterar a data, atualize o JSON, o `<time>` da faixa, o texto do Download, a mensagem de contingência em `countdown.mjs` e a expectativa do teste em `scripts/check.mjs` antes de publicar. Os testes cobrem fuso, virada de unidades, instante de lançamento, período posterior e data inválida.
+
+## Publicação no Cloudflare
 
 Hospedagem principal: **https://neravosk-portal.pages.dev/**, projeto Cloudflare Pages `neravosk-portal`. Após o fundador concluir o login no painel, o projeto foi conectado ao repositório exclusivo `Magno-Leopoldo/NERAVOSK-Portal`, com implantações automáticas da branch `main`. Framework: None; comando de validação: `node scripts/check.mjs`; saída: `dist`; raiz do repositório; sem variáveis secretas ou serviços adicionais.
 

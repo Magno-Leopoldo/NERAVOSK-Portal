@@ -4,6 +4,8 @@
   "status": "in_development",
   "planned_release": "Alpha 01",
   "tentative_date": "2026-12-06",
+  "scheduled_launch_at": "2026-12-06T14:00:00-03:00",
+  "launch_timezone": "America/Sao_Paulo",
   "distribution_authorized": false,
   "downloads": []
 }
