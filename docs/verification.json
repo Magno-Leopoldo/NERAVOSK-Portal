@@ -1,0 +1,125 @@
+{
+  "public_url": "https://magno-leopoldo.github.io/NERAVOSK-Portal/",
+  "http_assets_verified": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "4434ddcef07a910a88fad6ebad231423e7a0a5dbd0e5527be65b1ca939f72262"
+    },
+    {
+      "file": "styles.css",
+      "status": 200,
+      "sha256": "456c96cecd7e4d5642e3b5a3ef1e64bd58eec12bab950a81c68a5432d685d011"
+    },
+    {
+      "file": "404.html",
+      "status": 200,
+      "sha256": "3ee28add999601638295d5ee9f15244fef330c251e572c0520f715c8c1e7a112"
+    },
+    {
+      "file": "releases.json",
+      "status": 200,
+      "sha256": "650355a176b08051dfde97b003e76245bb01a7c805ccce5619430cfe7fd715ad"
+    },
+    {
+      "file": "sitemap.xml",
+      "status": 200,
+      "sha256": "a3186d25356a4c9de38c79d9623dbfc4126319503bde0ff8fcd51bb4bd182554"
+    },
+    {
+      "file": "robots.txt",
+      "status": 200,
+      "sha256": "7d24199d7d1778995c58f09aab08fb25582f94805a34dc57d7ddec566c463331"
+    },
+    {
+      "file": "app.js",
+      "status": 200,
+      "sha256": "4e4bf7a506871d6e8541ce7668882e2a1b07718f4746fd48791f52b00866aa4a"
+    },
+    {
+      "file": "assets/human-concept.webp",
+      "status": 200,
+      "sha256": "a1bf8ffe2de0f44825b1114f879c743b7142754962ecdcefdcba73ab737e17b5"
+    },
+    {
+      "file": "assets/arcane-temple.webp",
+      "status": 200,
+      "sha256": "40f6c2361b637b32ff36c51e3a08a59e44d19a460244472876cb2bf52e31a294"
+    },
+    {
+      "file": "assets/village.webp",
+      "status": 200,
+      "sha256": "471f43d352a717ca4f73a67f39f630e206cd5aad74fb4eefa8400794bf027c2a"
+    },
+    {
+      "file": "assets/human-directions.png",
+      "status": 200,
+      "sha256": "ebba9b2481ab2e8ad3539735aefc663c7f596ad2aa0e0a6c5f9a716d01616019"
+    },
+    {
+      "file": "assets/provenance.json",
+      "status": 200,
+      "sha256": "e017e449957863eeedc638e2b98ab70e2fc0120add07bd283630c1ae2523b6b6"
+    },
+    {
+      "file": "assets/arcane-exterior.webp",
+      "status": 200,
+      "sha256": "d647c48041a0b0ef2fa0ad87a44fa728572b620e8821615e66f3ac84887c7f1a"
+    },
+    {
+      "file": "assets/sigil.svg",
+      "status": 200,
+      "sha256": "2e197013ce204cf55af9ea69f387d820d4c0c38a5f7606b4ed2aa6678f9c244f"
+    },
+    {
+      "file": "assets/aktsu-concept.webp",
+      "status": 200,
+      "sha256": "af11c8e42de8b0238fb15ce4de949597cf1cda69ba93ad6489f70ba139a4067b"
+    },
+    {
+      "file": "assets/human-sprite.png",
+      "status": 200,
+      "sha256": "dfb8b5d48cc096bc80701f6ce162892d7a6cdbce9c8bddc1ad027d8bf1613c85"
+    },
+    {
+      "file": "assets/aktsu-sprite.png",
+      "status": 200,
+      "sha256": "c5dc287b5d4012b912e7e87637acb3b106d3132d337be5bae4c2d99fb2f9f8bb"
+    },
+    {
+      "file": "assets/arcane-concept.webp",
+      "status": 200,
+      "sha256": "fed758c6cea2dfc325afaf04e9d7907d6df7d203275936b9f0039063d084ccec"
+    },
+    {
+      "file": "assets/aktsu-directions.png",
+      "status": 200,
+      "sha256": "a44813f93ad143162ba808f5aa01ef6e4ac51a74d6a3272a8f935cd1764ca0f2"
+    }
+  ],
+  "all_live_bytes_match_local": true,
+  "custom_404_verified": true,
+  "original_source_files_verified_unchanged": 14,
+  "download_catalog_empty": true,
+  "browser_checks": {
+    "widths_without_horizontal_overflow": [
+      320,
+      390,
+      768,
+      1258
+    ],
+    "gallery_filters": {
+      "all": 6,
+      "environment": 3,
+      "concept": 1,
+      "characters": 2
+    },
+    "lightbox_open_close_and_escape": true,
+    "focus_returns_to_trigger": true,
+    "mobile_menu_opens_and_closes_on_navigation": true,
+    "download_disabled": true,
+    "console_warnings_errors_observed": 0,
+    "images_missing_observed": 0
+  },
+  "limits": "One browser engine in this session; no full assistive-technology audit or physical device matrix. Cloudflare-specific response headers await Cloudflare migration."
+}
