@@ -27,6 +27,10 @@ check(remainingTime(NaN)===null,'Invalid date must not display NaN');
 check(releases.distribution_authorized===false&&releases.downloads.length===0,'Internal builds must remain unavailable');
 check(/class="button unavailable"[^>]*disabled/.test(html),'Download must be disabled');
 check(!/<(?:iframe|form)\b/.test(html),'No accounts or embedded trackers');
+check(!/class="image-tag"/.test(html),'Remove hero production tag');
+check(!/src="assets\/(?:village|human-concept|aktsu-concept|arcane-temple|arcane-exterior)\.webp"/.test(html),'Removed misleading scenes and portrait crops');
+check(!/Sprites de produção|sprites v03|recursos modulares/i.test(html),'Public artwork labels must avoid production jargon');
+for(const [,attrs] of html.matchAll(/<button([^>]*class="gallery-open"[^>]*)>/g))check(/data-title=/.test(attrs)&&/data-kind=/.test(attrs)&&/data-caption=/.test(attrs),'Every art needs title, category and description');
 check(html.includes('prefers-reduced-motion')||(await readFile(join(dist,'styles.css'),'utf8')).includes('prefers-reduced-motion'),'Reduced motion');
 let bytes=0;
 async function walk(dir){for(const e of await readdir(dir,{withFileTypes:true})){const p=join(dir,e.name);if(e.isDirectory()){await walk(p);continue;}const buf=await readFile(p);bytes+=buf.length;check(!/\.(?:exe|dll|zip|blend|pxo|sav|env)$/i.test(e.name),`Forbidden payload ${e.name}`);if(/\.(?:html|css|js|json|txt|xml)$/.test(e.name))check(!/(?:\/Users\/|C:\\\\|gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}|BEGIN .*PRIVATE KEY)/.test(buf.toString()),'Private data pattern in public file');}}

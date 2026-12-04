@@ -20,7 +20,10 @@ let lastTrigger;
 document.querySelectorAll('.gallery-open').forEach(button => button.addEventListener('click', () => {
   lastTrigger = button;
   lightboxImage.src = button.dataset.full;
+  document.querySelector('#lightbox-title').textContent = button.dataset.title;
+  document.querySelector('#lightbox-kind').textContent = button.dataset.kind;
   lightboxImage.alt = button.querySelector('img').alt;
+  lightboxImage.classList.toggle('pixel', button.querySelector('img').classList.contains('pixel'));
   document.querySelector('#lightbox-caption').textContent = button.dataset.caption;
   lightbox.showModal(); document.body.classList.add('modal-open');
 }));
