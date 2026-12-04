@@ -13,7 +13,7 @@ Para migrar ao Cloudflare Pages com a conta do fundador conectada:
 1. Crie um novo projeto Pages exclusivo para o portal e conecte este repositório, sem ampliar o acesso para repositórios do jogo ou de outros projetos.
 2. Selecione `main`, nenhum framework, sem comando de build e saída `dist`.
 3. Publique e verifique todas as seções, filtros, ampliação, página 404 e ausência de downloads internos.
-4. Atualize a URL canônica, `og:url`, `og:image`, `robots.txt` e `sitemap.xml` para o endereço final retornado pela hospedagem.
+4. Atualize a URL canônica, `og:url`, `og:image`, `robots.txt`, `sitemap.xml` e os links absolutos de `404.html` para o endereço final retornado pela hospedagem.
 5. O arquivo `dist/_headers` já prepara os cabeçalhos do Cloudflare. Confirme-os na resposta HTTPS. GitHub Pages não aplica esse arquivo; a política básica de conteúdo também existe como meta no HTML, com as limitações desse formato.
 
 Alternativa sem integração Git: após autenticar no Wrangler oficial, crie um projeto Direct Upload e execute `wrangler pages deploy dist --project-name <nome-confirmado> --branch main`. Um projeto Direct Upload não pode depois ser convertido em integração Git; por isso, a integração com este repositório é preferível para manutenção.
