@@ -1,0 +1,69 @@
+{
+  "project": "NERAVOSK WEB-001",
+  "copyright": "2026 NERAVOSK. All rights reserved. No game-source or art-source license granted.",
+  "note": "Official existing references and assets reused for the institutional portal. Concept artwork and compositions are labeled. The typographic wordmark and N monogram are temporary web treatments, not a pre-existing approved logo.",
+  "assets": [
+    {
+      "file": "arcane-concept.webp",
+      "source_reference": "Territorio Arcano v01 — official approved concept, AI-assisted artwork",
+      "treatment": "web derivative, WebP",
+      "source_sha256": "7298bd7c5fdf806f431f7b78c492f35713b72ddae752ae247b3a868fa1c08500",
+      "sha256": "fed758c6cea2dfc325afaf04e9d7907d6df7d203275936b9f0039063d084ccec"
+    },
+    {
+      "file": "human-concept.webp",
+      "source_reference": "Official Human reference board; portrait crop",
+      "treatment": "web derivative, crop and WebP",
+      "source_sha256": "3edc57ce48aea866776aebc51aae1fe59bbda89fb5cbff9ae24a4b7b3a6e9783",
+      "sha256": "a1bf8ffe2de0f44825b1114f879c743b7142754962ecdcefdcba73ab737e17b5"
+    },
+    {
+      "file": "aktsu-concept.webp",
+      "source_reference": "Official Aktsu reference board; portrait crop",
+      "treatment": "web derivative, crop and WebP",
+      "source_sha256": "40e2c16d509a03d900736768b49a3f20932d610feb87c38d427e25422a7bb538",
+      "sha256": "af11c8e42de8b0238fb15ce4de949597cf1cda69ba93ad6489f70ba139a4067b"
+    },
+    {
+      "file": "village.webp",
+      "source_reference": "Lote 02 artistic composition; NOT Unity gameplay capture",
+      "treatment": "web derivative, WebP",
+      "source_sha256": "a8e32548cef72558d4db9b2fd7020457e4ab77a331e3ada913aac14200390f31",
+      "sha256": "471f43d352a717ca4f73a67f39f630e206cd5aad74fb4eefa8400794bf027c2a"
+    },
+    {
+      "file": "arcane-temple.webp",
+      "source_reference": "Lote 03 modular artistic composition; NOT Unity gameplay capture",
+      "treatment": "web derivative, WebP",
+      "source_sha256": "29f4f35bdb215a0213948c09561883dd7b893789f9e8a1763594dc82a3a36225",
+      "sha256": "40f6c2361b637b32ff36c51e3a08a59e44d19a460244472876cb2bf52e31a294"
+    },
+    {
+      "file": "arcane-exterior.webp",
+      "source_reference": "Lote 03 modular exterior composition; NOT Unity gameplay capture",
+      "treatment": "web derivative, WebP",
+      "source_sha256": "399a981c8aa8e2d6024f30b8cbb0bc4e9f61a83be8fc577a10c7b02a5d7bd638",
+      "sha256": "d647c48041a0b0ef2fa0ad87a44fa728572b620e8821615e66f3ac84887c7f1a"
+    },
+    {
+      "file": "human-directions.png",
+      "source_reference": "Official human static sprites, four directions",
+      "treatment": "transparent canvas crop and nearest-neighbor 2x; sprite pixels unchanged"
+    },
+    {
+      "file": "human-sprite.png",
+      "source_reference": "Official human south static sprite",
+      "treatment": "transparent canvas crop only; sprite pixels unchanged"
+    },
+    {
+      "file": "aktsu-directions.png",
+      "source_reference": "Official aktsu static sprites, four directions",
+      "treatment": "transparent canvas crop and nearest-neighbor 2x; sprite pixels unchanged"
+    },
+    {
+      "file": "aktsu-sprite.png",
+      "source_reference": "Official aktsu south static sprite",
+      "treatment": "transparent canvas crop only; sprite pixels unchanged"
+    }
+  ]
+}
