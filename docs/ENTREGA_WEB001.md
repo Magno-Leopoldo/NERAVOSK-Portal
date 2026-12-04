@@ -2,11 +2,11 @@
 
 Entrega em 04/12/2026, para a direção geral de Nera e avaliação do fundador.
 
-**Portal público:** https://magno-leopoldo.github.io/NERAVOSK-Portal/
+**Portal público principal:** https://neravosk-portal.pages.dev/
 
 **Repositório exclusivo do portal:** https://github.com/Magno-Leopoldo/NERAVOSK-Portal
 
-O site está publicado por HTTPS no GitHub Pages. Cloudflare Pages permanece como alvo preferencial, pendente de acesso autenticado à conta do fundador. Nenhum domínio foi comprado ou configurado nesta missão. R2 não foi provisionado.
+O site está publicado por HTTPS no Cloudflare Pages, projeto `neravosk-portal`, conectado ao repositório exclusivo do portal. Atualizações de `main` disparam validação e implantação automática de `dist/`. GitHub Pages foi a publicação inicial e permanece como endereço alternativo. Nenhum domínio próprio foi comprado ou configurado nesta missão. R2 não foi provisionado.
 
 ## Experiência entregue
 
@@ -23,11 +23,11 @@ HTML5, CSS responsivo, JavaScript nativo, imagens WebP e PNG. Sem framework, dep
 - `dist/`: arquivos publicados, sete seções, página 404, catálogo de futuras versões e imagens.
 - `scripts/check.mjs`: verificação de integridade e restrições do portal.
 - `scripts/publish-pages.sh`: validação e publicação do diretório `dist` na branch `gh-pages`.
-- `docs/INTEGRACAO_E_PUBLICACAO.md`: manutenção, migração ao Cloudflare e distribuição futura.
+- `docs/INTEGRACAO_E_PUBLICACAO.md`: manutenção no Cloudflare e distribuição futura.
 - `docs/verification.json`: evidências técnicas e hashes dos arquivos públicos.
 - `docs/screenshots/`: capturas das sete seções e exemplos móveis.
 
-`main` contém o fonte do portal e sua documentação. `gh-pages` contém somente o conteúdo de `dist/`. O repositório público não contém fontes privados do jogo, credenciais, salvamentos, editáveis do ArtLab ou executáveis internos. A publicação das artes no portal não concede licença de reutilização.
+`main` contém o fonte do portal e sua documentação; o Cloudflare publica somente `dist/`. `gh-pages` contém a cópia do endereço alternativo do GitHub Pages. O repositório público não contém fontes privados do jogo, credenciais, salvamentos, editáveis do ArtLab ou executáveis internos. A publicação das artes no portal não concede licença de reutilização.
 
 ## Testes e evidências
 
@@ -47,19 +47,19 @@ Esta validação cobre um motor de navegador nesta sessão. Não representa audi
 
 ## Custos
 
-Nenhuma compra ou contratação paga foi realizada. A publicação inicial utiliza GitHub Pages em repositório público. Não há banco de dados, servidor de aplicação, R2 ou domínio pago provisionado. Custos futuros de domínio, armazenamento e distribuição de executáveis precisam ser avaliados e autorizados antes de qualquer contratação. Os limites do plano gratuito do provedor continuam aplicáveis.
+Nenhuma compra ou contratação paga foi realizada. A hospedagem principal utiliza Cloudflare Pages, com GitHub para versionamento. Não há banco de dados, servidor de aplicação, R2 ou domínio pago provisionado. Custos futuros de domínio, armazenamento e distribuição de executáveis precisam ser avaliados e autorizados antes de qualquer contratação. Os limites do plano gratuito do provedor continuam aplicáveis.
 
 ## Pendências e limites
 
-- Acesso ao Cloudflare para migração à hospedagem preferencial e eventual domínio próprio.
-- Os cabeçalhos de resposta de `dist/_headers` serão aplicados no Cloudflare; GitHub Pages não os aplica. A política básica de conteúdo está no HTML, sem equivalência completa a cabeçalhos de resposta.
+- Domínio próprio, se o fundador desejar configurá-lo futuramente; o endereço público atual é fornecido pelo Cloudflare.
+- O endereço alternativo do GitHub Pages não aplica os cabeçalhos de `dist/_headers`; o endereço principal do Cloudflare os aplica.
 - Capturas reais autorizadas da Unity, imagens e fichas confirmadas do bestiário e logotipo oficial separado.
 - Executável autorizado, requisitos testados, tamanho, SHA-256 e notas oficiais para a futura liberação do download.
 - O catálogo JSON de distribuição está preparado; ele não libera downloads automaticamente. A atualização do HTML continua necessária e está documentada.
 
 ## Futuras atualizações
 
-Edite os arquivos de `dist`, preserve as legendas das imagens, execute `npm test`, confira computador e celular, faça commit e execute `sh scripts/publish-pages.sh`. A guia de integração detalha a migração ao Cloudflare e os passos para publicar somente builds expressamente autorizados pelo fundador.
+Edite os arquivos de `dist`, preserve as legendas das imagens, execute `npm test`, confira computador e celular, faça commit e envie `main`. O Cloudflare Pages publica automaticamente; aguarde o sucesso da implantação antes de anunciar a atualização. A guia de integração detalha os passos para publicar somente builds expressamente autorizados pelo fundador.
 
 ## Capturas
 

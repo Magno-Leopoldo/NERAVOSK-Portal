@@ -6,17 +6,17 @@ Alpha 01 em desenvolvimento. A data de 06/12/2026 é uma previsão experimental 
 
 ## Hospedagem
 
-O alvo preferencial continua sendo Cloudflare Pages. A verificação local encontrou o Cloudflare sem autenticação no painel e no Wrangler. O GitHub estava autenticado; GitHub Pages é a alternativa inicial para disponibilizar o portal sem aguardar esse acesso. Não houve compra, contratação de plano ou alteração em outros projetos.
+Hospedagem principal: **https://neravosk-portal.pages.dev/**, projeto Cloudflare Pages `neravosk-portal`. Após o fundador concluir o login no painel, o projeto foi conectado ao repositório exclusivo `Magno-Leopoldo/NERAVOSK-Portal`, com implantações automáticas da branch `main`. Framework: None; comando de validação: `node scripts/check.mjs`; saída: `dist`; raiz do repositório; sem variáveis secretas ou serviços adicionais.
 
-Para migrar ao Cloudflare Pages com a conta do fundador conectada:
+Para atualizar:
 
-1. Crie um novo projeto Pages exclusivo para o portal e conecte este repositório, sem ampliar o acesso para repositórios do jogo ou de outros projetos.
-2. Selecione `main`, nenhum framework, sem comando de build e saída `dist`.
-3. Publique e verifique todas as seções, filtros, ampliação, página 404 e ausência de downloads internos.
-4. Atualize a URL canônica, `og:url`, `og:image`, `robots.txt`, `sitemap.xml` e os links absolutos de `404.html` para o endereço final retornado pela hospedagem.
-5. O arquivo `dist/_headers` já prepara os cabeçalhos do Cloudflare. Confirme-os na resposta HTTPS. GitHub Pages não aplica esse arquivo; a política básica de conteúdo também existe como meta no HTML, com as limitações desse formato.
+1. Edite os arquivos de `dist` e execute `npm test` e `node --check dist/app.js`.
+2. Confira a prévia no computador e no celular; faça commit e envie `main` ao GitHub.
+3. Aguarde a implantação automática terminar com sucesso em Deployments, no projeto `neravosk-portal` do Cloudflare.
+4. Verifique as seções, filtros, ampliação, página 404 e ausência de downloads internos no endereço público.
+5. O arquivo `dist/_headers` configura os cabeçalhos de resposta no Cloudflare. Ao mudar de domínio, atualize a URL canônica, `og:url`, `og:image`, `robots.txt`, `sitemap.xml` e os links absolutos de `404.html`.
 
-Alternativa sem integração Git: após autenticar no Wrangler oficial, crie um projeto Direct Upload e execute `wrangler pages deploy dist --project-name <nome-confirmado> --branch main`. Um projeto Direct Upload não pode depois ser convertido em integração Git; por isso, a integração com este repositório é preferível para manutenção.
+O GitHub Pages foi a hospedagem inicial enquanto o acesso ao Cloudflare estava desconectado. Seu endereço anterior continua disponível como alternativa e não é atualizado automaticamente pelo Cloudflare. `scripts/publish-pages.sh` atualiza essa alternativa quando necessário. Não houve compra, contratação de plano ou alteração em outros projetos. O projeto principal usa integração Git; não crie outro projeto Direct Upload para atualizá-lo. A sessão do painel não autentica automaticamente o Wrangler local; a manutenção por push no GitHub dispensa esse login.
 
 Referências oficiais: [Cloudflare Pages Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/), [limites de Pages](https://developers.cloudflare.com/pages/platform/limits/), [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 

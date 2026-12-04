@@ -2,6 +2,8 @@
 
 Portal institucional WEB-001, separado do jogo e do ArtLab. HTML, CSS e JavaScript sem bibliotecas ou etapa de compilação. Conteúdo em português, navegação responsiva, galeria filtrável e ampliação acessível por teclado.
 
+Site: https://neravosk-portal.pages.dev/ — Cloudflare Pages conectado a este repositório, branch `main`, comando de validação `node scripts/check.mjs`, saída `dist`.
+
 ## Estrutura
 
 - `dist/`: único diretório de publicação; sete seções em uma página, página 404, imagens otimizadas e catálogo de distribuição.
@@ -23,7 +25,7 @@ Prévia em `http://127.0.0.1:4173`. Não há dependências npm para instalar.
 
 ## Atualizar
 
-Edite `dist/index.html`, `dist/styles.css` ou `dist/app.js`; mantenha as legendas de conceito e montagem. Execute `npm test`, confira a prévia no computador e no celular e faça commit. Execute `sh scripts/publish-pages.sh` para enviar `main` e publicar somente `dist/` na branch `gh-pages`. A implantação é realizada pelo GitHub Pages a partir dessa branch.
+Edite `dist/index.html`, `dist/styles.css` ou `dist/app.js`; mantenha as legendas de conceito e montagem. Execute `npm test`, confira a prévia no computador e no celular, faça commit e execute `git push origin main`. O Cloudflare Pages valida e publica `dist/` automaticamente. Confira o resultado em Deployments antes de anunciar a atualização. `scripts/publish-pages.sh` permanece somente como opção para atualizar o endereço alternativo do GitHub Pages.
 
 Artes e código deste portal são reservados ao projeto NERAVOSK. A disponibilidade pública não concede licença de reutilização das artes nem acesso ao código-fonte do jogo.
 
