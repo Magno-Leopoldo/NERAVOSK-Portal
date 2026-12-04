@@ -39,9 +39,10 @@ HTML5, CSS responsivo, JavaScript nativo, imagens WebP e PNG. Sem framework, dep
 - Nenhum aviso ou erro de console observado nas sessões de inspeção; nenhuma imagem ausente na conferência final.
 - 19 arquivos públicos retornaram conteúdo idêntico ao local, por comparação de bytes e SHA-256.
 - Página 404 personalizada validada em um caminho inexistente com subdiretório.
-- HTTPS confirmado e publicação concluída pelo GitHub.
+- HTTPS e publicação no Cloudflare confirmados; atualização automática de `main` comprovada pela implantação do commit `313d578`.
+- Os 19 arquivos do Cloudflare conferem com a versão local via curl; cabeçalhos de resposta e 404 personalizado verificados. Evidências em `docs/cloudflare-verification.json`.
 - 14 arquivos originais utilizados como referência conferidos por hash e preservados. Não houve alteração no ArtLab, Unity ou PipelineLab.
-- Conteúdo público estático: 934.610 bytes, aproximadamente 0,93 MB. Capturas e documentação do repositório não são carregadas pelo portal.
+- Conteúdo público estático: 934.505 bytes, aproximadamente 0,93 MB. Capturas e documentação do repositório não são carregadas pelo portal.
 
 Esta validação cobre um motor de navegador nesta sessão. Não representa auditoria completa de acessibilidade, testes em todos os dispositivos físicos ou medição padronizada de desempenho. A preferência por redução de movimento está implementada em CSS; não foi feita uma auditoria de tecnologias assistivas.
 

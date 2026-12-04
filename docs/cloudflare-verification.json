@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-04",
+  "url": "https://neravosk-portal.pages.dev/",
+  "hosting": "Cloudflare Pages",
+  "project": "neravosk-portal",
+  "production_branch": "main",
+  "validated_content_commit": "313d5786a99c6060fe1fbdcfafb21e61b48df3a9",
+  "automated_git_deployments": true,
+  "all_19_public_files_match_local": true,
+  "http_client": "curl following standard clean-URL redirects",
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "ca7f2f6f2d5a7fd5b7dc12727a884b6262fa46f5ddf448418c70c5e9a450fb8a"
+    },
+    {
+      "file": "styles.css",
+      "sha256": "456c96cecd7e4d5642e3b5a3ef1e64bd58eec12bab950a81c68a5432d685d011"
+    },
+    {
+      "file": "404.html",
+      "sha256": "ba98c9d37652fd6975ad31ca023c83fc3ecdb6fffeb7cc88485f58020d6ccada"
+    },
+    {
+      "file": "releases.json",
+      "sha256": "650355a176b08051dfde97b003e76245bb01a7c805ccce5619430cfe7fd715ad"
+    },
+    {
+      "file": "sitemap.xml",
+      "sha256": "0ff56204a9184e8c9da63f19597b8b75fc5e613d2c8a86bef38e5cd9f2e211e0"
+    },
+    {
+      "file": "robots.txt",
+      "sha256": "89d7098616b4de703cae2f41e15680b9d5ed2f4f456c4bc7c45ffe533cebf279"
+    },
+    {
+      "file": "app.js",
+      "sha256": "4e4bf7a506871d6e8541ce7668882e2a1b07718f4746fd48791f52b00866aa4a"
+    },
+    {
+      "file": "assets/human-concept.webp",
+      "sha256": "a1bf8ffe2de0f44825b1114f879c743b7142754962ecdcefdcba73ab737e17b5"
+    },
+    {
+      "file": "assets/arcane-temple.webp",
+      "sha256": "40f6c2361b637b32ff36c51e3a08a59e44d19a460244472876cb2bf52e31a294"
+    },
+    {
+      "file": "assets/village.webp",
+      "sha256": "471f43d352a717ca4f73a67f39f630e206cd5aad74fb4eefa8400794bf027c2a"
+    },
+    {
+      "file": "assets/human-directions.png",
+      "sha256": "ebba9b2481ab2e8ad3539735aefc663c7f596ad2aa0e0a6c5f9a716d01616019"
+    },
+    {
+      "file": "assets/provenance.json",
+      "sha256": "e017e449957863eeedc638e2b98ab70e2fc0120add07bd283630c1ae2523b6b6"
+    },
+    {
+      "file": "assets/arcane-exterior.webp",
+      "sha256": "d647c48041a0b0ef2fa0ad87a44fa728572b620e8821615e66f3ac84887c7f1a"
+    },
+    {
+      "file": "assets/sigil.svg",
+      "sha256": "2e197013ce204cf55af9ea69f387d820d4c0c38a5f7606b4ed2aa6678f9c244f"
+    },
+    {
+      "file": "assets/aktsu-concept.webp",
+      "sha256": "af11c8e42de8b0238fb15ce4de949597cf1cda69ba93ad6489f70ba139a4067b"
+    },
+    {
+      "file": "assets/human-sprite.png",
+      "sha256": "dfb8b5d48cc096bc80701f6ce162892d7a6cdbce9c8bddc1ad027d8bf1613c85"
+    },
+    {
+      "file": "assets/aktsu-sprite.png",
+      "sha256": "c5dc287b5d4012b912e7e87637acb3b106d3132d337be5bae4c2d99fb2f9f8bb"
+    },
+    {
+      "file": "assets/arcane-concept.webp",
+      "sha256": "fed758c6cea2dfc325afaf04e9d7907d6df7d203275936b9f0039063d084ccec"
+    },
+    {
+      "file": "assets/aktsu-directions.png",
+      "sha256": "a44813f93ad143162ba808f5aa01ef6e4ac51a74d6a3272a8f935cd1764ca0f2"
+    }
+  ],
+  "headers_verified": {
+    "server": "cloudflare",
+    "content-security-policy": "default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin"
+  },
+  "https_verified": true,
+  "custom_nested_404_verified": true,
+  "browser": {
+    "gallery_character_filter_count": 2,
+    "modal_opens_and_closes": true,
+    "download_disabled": true,
+    "canonical_points_to_cloudflare": true,
+    "warnings_or_errors_observed": 0
+  },
+  "public_bytes": 934505,
+  "paid_services_contracted": false,
+  "custom_domain_configured": false,
+  "R2_provisioned": false,
+  "known_limit": "Generic Python urllib requests received Cloudflare 403/1010; browser and curl work normally. No protection settings changed."
+}
