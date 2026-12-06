@@ -30,7 +30,7 @@ if (typeof document !== 'undefined') {
         clock.setAttribute('aria-label', `${phrase(time.days, 'dia')}, ${phrase(time.hours, 'hora')}, ${phrase(time.minutes, 'minuto')} e ${phrase(time.seconds, 'segundo')} para a Alpha 01`);
         if (time.ended) {
           clearInterval(interval);
-          if (status.textContent !== 'Aguardando liberação oficial') status.textContent = 'Aguardando liberação oficial';
+          if (status.textContent !== 'Alpha 01 Experimental disponível') status.textContent = 'Alpha 01 Experimental disponível';
           clock.setAttribute('aria-label', 'Contagem concluída. Aguardando liberação oficial.');
         }
         return time.ended;
