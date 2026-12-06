@@ -24,8 +24,10 @@ assert.deepEqual(remainingTime(launch,launch),{days:0,hours:0,minutes:0,seconds:
 assert.deepEqual(remainingTime(launch,launch+3600000),{days:0,hours:0,minutes:0,seconds:0,ended:true});checks++;
 check(remainingTime(launch,launch-1).seconds===1,'Countdown must not end early');
 check(remainingTime(NaN)===null,'Invalid date must not display NaN');
-check(releases.distribution_authorized===false&&releases.downloads.length===0,'Internal builds must remain unavailable');
-check(/class="button unavailable"[^>]*disabled/.test(html),'Download must be disabled');
+check(releases.distribution_authorized===true&&releases.downloads.length===1,'Exactly one authorized download');
+const dl=releases.downloads[0];check(/^https:\/\/github\.com\/Magno-Leopoldo\/NERAVOSK-Portal\/releases\/download\//.test(dl.url),'Download must be the official GitHub Release');
+check(/^[0-9A-F]{64}$/.test(dl.sha256)&&dl.size_bytes>0,'Download needs SHA-256 and size');
+check(html.includes(`href="${dl.url}"`)&&html.includes(dl.sha256),'Download button and SHA-256 must match releases.json');
 check(!/<(?:iframe|form)\b/.test(html),'No accounts or embedded trackers');
 check(!/class="image-tag"/.test(html),'Remove hero production tag');
 check(!/src="assets\/(?:village|human-concept|aktsu-concept|arcane-temple|arcane-exterior)\.webp"/.test(html),'Removed misleading scenes and portrait crops');

@@ -1,11 +1,22 @@
 {
   "schema_version": 1,
   "game": "NERAVOSK",
-  "status": "in_development",
+  "status": "released",
   "planned_release": "Alpha 01",
   "tentative_date": "2026-12-06",
   "scheduled_launch_at": "2026-12-06T14:00:00-03:00",
   "launch_timezone": "America/Sao_Paulo",
-  "distribution_authorized": false,
-  "downloads": []
+  "distribution_authorized": true,
+  "downloads": [
+    {
+      "name": "NERAVOSK Alpha 01 Experimental",
+      "platform": "windows-x64",
+      "version": "0.1.0-alpha01.E.win1",
+      "file": "NERAVOSK_Alpha01_Setup.exe",
+      "url": "https://github.com/Magno-Leopoldo/NERAVOSK-Portal/releases/download/alpha01-experimental/NERAVOSK_Alpha01_Setup.exe",
+      "notes": "https://github.com/Magno-Leopoldo/NERAVOSK-Portal/releases/tag/alpha01-experimental",
+      "size_bytes": 28169815,
+      "sha256": "98DE783297E237EB0D3AE043552AB6751A20DC3F7F3631AD0704FF7B066301C2"
+    }
+  ]
 }
