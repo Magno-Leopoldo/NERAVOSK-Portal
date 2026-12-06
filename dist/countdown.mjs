@@ -13,6 +13,8 @@ export function remainingTime(target, now = Date.now()) {
 if (typeof document !== 'undefined') {
   const clock = document.querySelector('.launch-clock');
   const status = document.querySelector('#countdown-status');
+  const launchDate = document.querySelector('.launch-date');
+  const launchDownload = document.querySelector('.launch-download');
   let interval;
   async function startCountdown() {
     try {
@@ -31,7 +33,9 @@ if (typeof document !== 'undefined') {
         if (time.ended) {
           clearInterval(interval);
           if (status.textContent !== 'Alpha 01 Experimental disponível') status.textContent = 'Alpha 01 Experimental disponível';
-          clock.setAttribute('aria-label', 'Contagem concluída. Aguardando liberação oficial.');
+          clock.hidden = true;
+          if (launchDate) launchDate.hidden = true;
+          if (launchDownload) launchDownload.hidden = false;
         }
         return time.ended;
       }
