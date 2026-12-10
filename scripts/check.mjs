@@ -1,5 +1,6 @@
 import {readFile, readdir, stat} from 'node:fs/promises';
 import {resolve, dirname, join} from 'node:path';
+import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 import {remainingTime} from '../dist/countdown.mjs';
@@ -18,7 +19,8 @@ for(const image of html.matchAll(/<img\b[^>]*>/g))check(/\balt="[^"]*"/.test(ima
 const releases=JSON.parse(await readFile(join(dist,'releases.json'),'utf8'));
 const launch=Date.parse(releases.scheduled_launch_at);
 check(launch===Date.parse('2026-12-06T17:00:00Z'),'Founder launch time: 14:00 Brasilia');
-check(html.includes(`datetime="${releases.scheduled_launch_at}"`),'Displayed date must match schedule');
+check(html.includes('datetime="2026-12-06"'),'Published launch date must remain visible');
+check(!html.includes('data-countdown='),'Released Alpha must not display an obsolete countdown');
 assert.deepEqual(remainingTime(launch,launch-90061000),{days:1,hours:1,minutes:1,seconds:1,ended:false});checks++;
 assert.deepEqual(remainingTime(launch,launch),{days:0,hours:0,minutes:0,seconds:0,ended:true});checks++;
 assert.deepEqual(remainingTime(launch,launch+3600000),{days:0,hours:0,minutes:0,seconds:0,ended:true});checks++;
@@ -28,12 +30,22 @@ check(releases.distribution_authorized===true&&releases.downloads.length===1,'Ex
 const dl=releases.downloads[0];check(/^https:\/\/github\.com\/Magno-Leopoldo\/NERAVOSK-Portal\/releases\/download\//.test(dl.url),'Download must be the official GitHub Release');
 check(/^[0-9A-F]{64}$/.test(dl.sha256)&&dl.size_bytes>0,'Download needs SHA-256 and size');
 check(html.includes(`href="${dl.url}"`),'Download button must match releases.json');
+check(dl.sha256==='98DE783297E237EB0D3AE043552AB6751A20DC3F7F3631AD0704FF7B066301C2'&&dl.size_bytes===28169815,'Preserve published installer identity');
 check(!/<(?:iframe|form)\b/.test(html),'No accounts or embedded trackers');
 check(!/class="image-tag"/.test(html),'Remove hero production tag');
 check(!/src="assets\/(?:village|human-concept|aktsu-concept|arcane-temple|arcane-exterior)\.webp"/.test(html),'Removed misleading scenes and portrait crops');
 check(!/Sprites de produção|sprites v03|recursos modulares/i.test(html),'Public artwork labels must avoid production jargon');
 for(const [,attrs] of html.matchAll(/<button([^>]*class="gallery-open"[^>]*)>/g))check(/data-title=/.test(attrs)&&/data-kind=/.test(attrs)&&/data-caption=/.test(attrs),'Every art needs title, category and description');
-check(html.includes('prefers-reduced-motion')||(await readFile(join(dist,'styles.css'),'utf8')).includes('prefers-reduced-motion'),'Reduced motion');
+check((await readFile(join(dist,'portal.css'),'utf8')).includes('prefers-reduced-motion'),'Active stylesheet respects reduced motion');
+check([...html.matchAll(/<h1\b/g)].length===1,'One primary heading');
+check(!/classe (?:Humano|Demônio)/i.test(html),'Playable races must not be mislabeled as classes');
+check(/<meta name="robots" content="index, follow/.test(html),'Indexable public content');
+const provenance=JSON.parse(await readFile(join(dist,'assets/provenance.json'),'utf8'));
+for(const asset of provenance.assets.filter(a=>a.sha256)){
+  const hash=createHash('sha256').update(await readFile(join(dist,'assets',asset.file))).digest('hex');
+  check(hash===asset.sha256,`Asset hash mismatch: ${asset.file}`);
+}
+for(const name of ['slime','wolf','spirit','guardian'])check(html.includes(`id="creature-${name}-title"`),`Missing creature ${name}`);
 let bytes=0;
 async function walk(dir){for(const e of await readdir(dir,{withFileTypes:true})){const p=join(dir,e.name);if(e.isDirectory()){await walk(p);continue;}const buf=await readFile(p);bytes+=buf.length;check(!/\.(?:exe|dll|zip|blend|pxo|sav|env)$/i.test(e.name),`Forbidden payload ${e.name}`);if(/\.(?:html|css|js|json|txt|xml)$/.test(e.name))check(!/(?:\/Users\/|C:\\\\|gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}|BEGIN .*PRIVATE KEY)/.test(buf.toString()),'Private data pattern in public file');}}
 await walk(dist);

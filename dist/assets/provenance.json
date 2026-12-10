@@ -1,34 +1,14 @@
 {
   "project": "NERAVOSK WEB-001",
   "copyright": "2026 NERAVOSK. All rights reserved. No game-source or art-source license granted.",
-  "note": "Official original assets reused for the institutional portal. Concept artwork is labeled in its gallery entry. Original ArtLab sources were preserved. Portrait-board crops and experimental scene mockups were removed from this public revision.",
+  "note": "Approved existing artwork and real game captures. Concepts and validation captures are labeled. No game source, saves or editable art sources are distributed.",
   "assets": [
     {
       "file": "arcane-concept.webp",
-      "source_reference": "Territorio Arcano v01 — official approved concept, AI-assisted artwork",
+      "source_reference": "Territorio Arcano v01 â€” official approved concept, AI-assisted artwork",
       "treatment": "web derivative, WebP",
       "source_sha256": "7298bd7c5fdf806f431f7b78c492f35713b72ddae752ae247b3a868fa1c08500",
       "sha256": "fed758c6cea2dfc325afaf04e9d7907d6df7d203275936b9f0039063d084ccec"
-    },
-    {
-      "file": "human-directions.png",
-      "source_reference": "Official human static sprites, four directions",
-      "treatment": "transparent canvas crop and nearest-neighbor 2x; sprite pixels unchanged"
-    },
-    {
-      "file": "human-sprite.png",
-      "source_reference": "Official human south static sprite",
-      "treatment": "transparent canvas crop only; sprite pixels unchanged"
-    },
-    {
-      "file": "aktsu-directions.png",
-      "source_reference": "Official aktsu static sprites, four directions",
-      "treatment": "transparent canvas crop and nearest-neighbor 2x; sprite pixels unchanged"
-    },
-    {
-      "file": "aktsu-sprite.png",
-      "source_reference": "Official aktsu south static sprite",
-      "treatment": "transparent canvas crop only; sprite pixels unchanged"
     },
     {
       "file": "forest-tree.png",
@@ -47,6 +27,387 @@
       "source_reference": "Lote 03 arcane crystal formation",
       "treatment": "Unmodified PNG copy; displayed separately from gameplay screenshots",
       "source_sha256": "abef6f4f811e9be6d5d17deca052d4d7bb0ac450b92ba81140905809bdf61e84"
+    },
+    {
+      "file": "bestiary/slime-verde.png",
+      "source_reference": "NERAVOSK Alpha 01, ART-MOB-001-B1; first Idle S frame from the creature SpriteSet used by its prefab",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "7d4ba0d79aa1af3b5ea4b49353062139bdfb1fd9",
+      "source_path": "Assets/Art/Creatures/GreenSlime/Idle/MOB-001_Idle_S_01.png",
+      "source_sprite_set": "Assets/Data/Art/SpriteSet_GreenSlime.asset",
+      "source_sha256": "43dcc43e464ee429d354455c5998de88a456be70e6d0f6216a5d2391317cdb73",
+      "sha256": "1e9b0f1125126450361874031cacd95436268ddf97081a1d99f8fdf79a4792e8",
+      "treatment": "Transparent outer-canvas crop only; native RGBA pixels unchanged, no resizing, recoloring or animation. Empty FX layer omitted; ground shadow omitted. CSS uses integer pixel enlargement.",
+      "crop_box": [
+        14,
+        20,
+        50,
+        48
+      ],
+      "width": 36,
+      "height": 28,
+      "approval_status": "approved",
+      "approval_reference": "Docs/APROVACOES.md (game), reviewed 2026-12-06; B1 approved, B2+B3 provisional",
+      "license": "proprietary-internal",
+      "author": "AI-generated concept; automated derivation by Codex",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not disclosed by the original tool; no model identity is inferred.",
+      "scope": "Portal review branch; production publication awaits founder visual review."
+    },
+    {
+      "file": "bestiary/lobo-selvagem.png",
+      "source_reference": "NERAVOSK Alpha 01, ART-MOB-002-B23; first Idle E frame from the creature SpriteSet used by its prefab",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "7d4ba0d79aa1af3b5ea4b49353062139bdfb1fd9",
+      "source_path": "Assets/Art/Creatures/WildWolf/Idle/MOB-002_Idle_E_01.png",
+      "source_sprite_set": "Assets/Data/Art/SpriteSet_WildWolf.asset",
+      "source_sha256": "1951f9092fe3cbe55e7158f7225cd87eec9aa6dc98f9e7d232dcd99741dc6d1b",
+      "sha256": "531d97ca365041e7b6e1efe47c9da5d87bde815417cbace96382265ecc06f1b7",
+      "treatment": "Transparent outer-canvas crop only; native RGBA pixels unchanged, no resizing, recoloring or animation. Empty FX layer omitted; ground shadow omitted. CSS uses integer pixel enlargement.",
+      "crop_box": [
+        32,
+        48,
+        96,
+        88
+      ],
+      "width": 64,
+      "height": 40,
+      "approval_status": "provisional",
+      "approval_reference": "Docs/APROVACOES.md (game), reviewed 2026-12-06; B1 approved, B2+B3 provisional",
+      "license": "proprietary-internal",
+      "author": "AI-assisted source concept; automated processing by Codex",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in (source concept only)",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not disclosed by the original tool; no model identity is inferred.",
+      "scope": "Portal review branch; production publication awaits founder visual review."
+    },
+    {
+      "file": "bestiary/espirito-arcano.png",
+      "source_reference": "NERAVOSK Alpha 01, ART-MOB-003-B1; first Idle S frame from the creature SpriteSet used by its prefab",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "7d4ba0d79aa1af3b5ea4b49353062139bdfb1fd9",
+      "source_path": "Assets/Art/Creatures/ArcaneSpirit/Idle/MOB-003_Idle_S_01.png",
+      "source_sprite_set": "Assets/Data/Art/SpriteSet_ArcaneSpirit.asset",
+      "source_sha256": "a12a7d1239f6e045086ab7f1d9611b24ddc9dc640421ec3463500b7bc612a3ab",
+      "sha256": "f0c0611c652db9c689f735681f65ebdf7e678ce700dc5c17ed3383bd51053209",
+      "treatment": "Transparent outer-canvas crop only; native RGBA pixels unchanged, no resizing, recoloring or animation. Empty FX layer omitted; ground shadow omitted. CSS uses integer pixel enlargement.",
+      "crop_box": [
+        32,
+        23,
+        64,
+        61
+      ],
+      "width": 32,
+      "height": 38,
+      "approval_status": "approved",
+      "approval_reference": "Docs/APROVACOES.md (game), reviewed 2026-12-06; B1 approved, B2+B3 provisional",
+      "license": "proprietary-internal",
+      "author": "AI-generated concept; automated derivation by Codex",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not disclosed by the original tool; no model identity is inferred.",
+      "scope": "Portal review branch; production publication awaits founder visual review."
+    },
+    {
+      "file": "bestiary/guardiao-arcano.png",
+      "source_reference": "NERAVOSK Alpha 01, ART-MOB-004-B23; first Idle S frame from the creature SpriteSet used by its prefab",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "7d4ba0d79aa1af3b5ea4b49353062139bdfb1fd9",
+      "source_path": "Assets/Art/Creatures/ArcaneGuardian/Idle/MOB-004_Idle_S_01.png",
+      "source_sprite_set": "Assets/Data/Art/SpriteSet_ArcaneGuardian.asset",
+      "source_sha256": "92e35d846e8169857696c0a7c6743ec56d6d90d311d8c5a90ad1dfbb7d49b540",
+      "sha256": "042c07adb885b4ba1558fc48b148c1977774a342c9b0e02c103bdff637689c56",
+      "treatment": "Transparent outer-canvas crop only; native RGBA pixels unchanged, no resizing, recoloring or animation. Empty FX layer omitted; ground shadow omitted. CSS uses integer pixel enlargement.",
+      "crop_box": [
+        38,
+        44,
+        154,
+        148
+      ],
+      "width": 116,
+      "height": 104,
+      "approval_status": "provisional",
+      "approval_reference": "Docs/APROVACOES.md (game), reviewed 2026-12-06; B1 approved, B2+B3 provisional",
+      "license": "proprietary-internal",
+      "author": "AI-assisted source concept; automated processing by Codex",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in (source concept only)",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not disclosed by the original tool; no model identity is inferred.",
+      "scope": "Portal review branch; production publication awaits founder visual review."
+    },
+    {
+      "file": "human-sprite.png",
+      "kind": "approved_character",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Human/Idle/S/PH001_WIN_Idle_S_01.png",
+          "sha256": "1a8cb108dff6bba3f9914aadc10875efa560af523b9e032d54de54d232d8db6b"
+        }
+      ],
+      "sha256": "1a8cb108dff6bba3f9914aadc10875efa560af523b9e032d54de54d232d8db6b",
+      "treatment": "Byte-identical approved south Idle frame; transparent canvas and native pixels preserved.",
+      "author": "AI-generated artwork; automated native-pixel derivation by Codex",
+      "license": "proprietary-internal",
+      "origin": "derived",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in",
+      "humanParticipation": "Founder supplied direction and explicitly approved the Windows study as official for Alpha01. No manual human pixel drawing or animation editing is asserted.",
+      "source_provenance_id": "ART-PLAYER-WINDOWS-HUMAN",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "human-directions.png",
+      "kind": "approved_character",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Human/Idle/S/PH001_WIN_Idle_S_01.png",
+          "sha256": "1a8cb108dff6bba3f9914aadc10875efa560af523b9e032d54de54d232d8db6b"
+        },
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Human/Idle/N/PH001_WIN_Idle_N_01.png",
+          "sha256": "6c3a61baa2d080e5110d2625a082d774c80d619b972e3be6fe635e1e1cfcedd3"
+        },
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Human/Idle/E/PH001_WIN_Idle_E_01.png",
+          "sha256": "adcb56f26c101fad5359b178f01bce6fa4e13c32c53e1bb930d3f0e8f6b89dbc"
+        },
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Human/Idle/W/PH001_WIN_Idle_W_01.png",
+          "sha256": "e241b16c240eaee11f7ce5d932ffdb90f67468f3e61f8e61ba5ab79e9ddd00df"
+        }
+      ],
+      "sha256": "d9b7690a60cd66811d9407779fdebaa5e140777555dc6034a54e2d731f9eea8b",
+      "treatment": "Native RGBA frames laid side by side S, N, E, W on a transparent canvas; no resampling or repainting.",
+      "author": "AI-generated artwork; automated native-pixel derivation by Codex",
+      "license": "proprietary-internal",
+      "origin": "derived",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in",
+      "humanParticipation": "Founder supplied direction and explicitly approved the Windows study as official for Alpha01. No manual human pixel drawing or animation editing is asserted.",
+      "source_provenance_id": "ART-PLAYER-WINDOWS-HUMAN",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "aktsu-sprite.png",
+      "kind": "approved_character",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Aktsu/Idle/S/AKTSU_WIN_Idle_S_01.png",
+          "sha256": "d49f8c28acdee2a27d00c2a71fc4dc58114c50c3671374c7b884ced973e4e840"
+        }
+      ],
+      "sha256": "d49f8c28acdee2a27d00c2a71fc4dc58114c50c3671374c7b884ced973e4e840",
+      "treatment": "Byte-identical approved south Idle frame; transparent canvas and native pixels preserved.",
+      "author": "AI-generated artwork; automated native-pixel derivation by Codex",
+      "license": "proprietary-internal",
+      "origin": "derived",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in",
+      "humanParticipation": "Founder supplied direction and explicitly approved the Windows study as official for Alpha01. No manual human pixel drawing or animation editing is asserted.",
+      "source_provenance_id": "ART-PLAYER-WINDOWS-AKTSU",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "aktsu-directions.png",
+      "kind": "approved_character",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Aktsu/Idle/S/AKTSU_WIN_Idle_S_01.png",
+          "sha256": "d49f8c28acdee2a27d00c2a71fc4dc58114c50c3671374c7b884ced973e4e840"
+        },
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Aktsu/Idle/N/AKTSU_WIN_Idle_N_01.png",
+          "sha256": "78abbe32c9862fc40bdb7a0308aeb7c2d95f689fe61e29c35fae5e35a8e7fe8c"
+        },
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Aktsu/Idle/E/AKTSU_WIN_Idle_E_01.png",
+          "sha256": "2ffda9c8c15e78ad53dbe9f6627373d030de69d5fdb3a59720efc5635b5142f0"
+        },
+        {
+          "path": "Assets/Art/Characters/WindowsApproved/Aktsu/Idle/W/AKTSU_WIN_Idle_W_01.png",
+          "sha256": "5afec1406fdd5376bdb036117696e63df2a815e8a3b0a34a57df86f2c83a7974"
+        }
+      ],
+      "sha256": "79a0627d55fee0e26a87d736c25ec33c8e305f4ab1bf386a3949a4152c522711",
+      "treatment": "Native RGBA frames laid side by side S, N, E, W on a transparent canvas; no resampling or repainting.",
+      "author": "AI-generated artwork; automated native-pixel derivation by Codex",
+      "license": "proprietary-internal",
+      "origin": "derived",
+      "generativeAI": true,
+      "aiTool": "OpenAI image_gen built-in",
+      "humanParticipation": "Founder supplied direction and explicitly approved the Windows study as official for Alpha01. No manual human pixel drawing or animation editing is asserted.",
+      "source_provenance_id": "ART-PLAYER-WINDOWS-AKTSU",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "brand/neravosk-logo.webp",
+      "kind": "official_brand",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/branding/NERAVOSK_logo_original_aprovada.webp",
+          "sha256": "9823a5f25afa50a11987e699fb01539eca4ce5398fdf6f1999372fe5926a8b94"
+        }
+      ],
+      "sha256": "9823a5f25afa50a11987e699fb01539eca4ce5398fdf6f1999372fe5926a8b94",
+      "treatment": "Byte-identical founder-approved official logo.",
+      "author": "NERAVOSK (founder-owned; AI-assisted)",
+      "license": "proprietary-internal",
+      "origin": "ai-assisted",
+      "generativeAI": true,
+      "source_provenance_id": "ART-BRAND-LOGO-001",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "brand/neravosk-emblem.png",
+      "kind": "official_brand",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/branding/NERAVOSK.ico",
+          "sha256": "b5ad4d39fc54188c679b0f997b8fbc16e88798ae149eb9b72f30d43926d00346"
+        }
+      ],
+      "sha256": "796807c234a9efcf246f6a4690e890c8b5b708eb7c3179b9e25663817e8c0974",
+      "treatment": "PNG extraction of the largest existing ICO frame; sword and ruby artwork unchanged.",
+      "author": "NERAVOSK - derived from ART-BRAND-LOGO-001; automated cut-out by Claude (Docs/branding/icon-candidates/make_icon_A.py, Docs/branding/make_icon_final.py)",
+      "license": "proprietary-internal",
+      "origin": "derived",
+      "generativeAI": true,
+      "source_provenance_id": "ART-BRAND-ICON-001",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "brand/neravosk.ico",
+      "kind": "official_brand",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/branding/NERAVOSK.ico",
+          "sha256": "b5ad4d39fc54188c679b0f997b8fbc16e88798ae149eb9b72f30d43926d00346"
+        }
+      ],
+      "sha256": "b5ad4d39fc54188c679b0f997b8fbc16e88798ae149eb9b72f30d43926d00346",
+      "treatment": "Byte-identical official application icon.",
+      "author": "NERAVOSK - derived from ART-BRAND-LOGO-001; automated cut-out by Claude (Docs/branding/icon-candidates/make_icon_A.py, Docs/branding/make_icon_final.py)",
+      "license": "proprietary-internal",
+      "origin": "derived",
+      "generativeAI": true,
+      "source_provenance_id": "ART-BRAND-ICON-001",
+      "aiModel": null,
+      "aiModelDisclosure": "Exact model/version was not exposed by the original tool; no identity is inferred."
+    },
+    {
+      "file": "gameplay/vila-riacho.webp",
+      "kind": "real_gameplay",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/evidence/alpha01-release/r03_humano_inicio.png",
+          "sha256": "c1c64dbb438bb8f3290fbbd41ffd014198e29783a9a4f273d32536da8dcc0ad9"
+        }
+      ],
+      "sha256": "46a805c9bc822d8722ca650abeadffa5bec0c02682bc0ba90c74caf38499a8b7",
+      "treatment": "Full 1280 x 720 capture converted to lossless WebP; decoded pixels identical; no crop, removal or composition.",
+      "author": "Existing in-engine validation capture, recorded in the game evidence",
+      "license": "proprietary-internal",
+      "capture_type": "real_gameplay",
+      "note": "Full screenshot from an existing internal validation session; test banner retained. No montage."
+    },
+    {
+      "file": "gameplay/circulo-arcano.webp",
+      "kind": "real_gameplay",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/evidence/alpha01-release/r16_demonio_inicio.png",
+          "sha256": "17129089d9eb6fb13ad3f9e4e2c940d8ae6a7c14e000c72ab42c03336f91d8a0"
+        }
+      ],
+      "sha256": "3cfefa1d1fabfab3cd55aa401ec1fba49df25a9d6eec561177d29fa9f84a1221",
+      "treatment": "Full 1280 x 720 capture converted to lossless WebP; decoded pixels identical; no crop, removal or composition.",
+      "author": "Existing in-engine validation capture, recorded in the game evidence",
+      "license": "proprietary-internal",
+      "capture_type": "real_gameplay",
+      "note": "Full screenshot from an existing internal validation session; test banner retained. No montage."
+    },
+    {
+      "file": "gameplay/planicies-combate.webp",
+      "kind": "real_gameplay",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/evidence/alpha01-release/r24_humano_slime_derrotado_xp.png",
+          "sha256": "636c9440e7f1f507c6a50bd6e3123a0372686dcf0aa5959ec0839bcb0fb5860a"
+        }
+      ],
+      "sha256": "81d48c6acf9efc068767ab942d838a5d0c4cf801bdae53760025c497249498a1",
+      "treatment": "Full 1280 x 720 capture converted to lossless WebP; decoded pixels identical; no crop, removal or composition.",
+      "author": "Existing in-engine validation capture, recorded in the game evidence",
+      "license": "proprietary-internal",
+      "capture_type": "real_gameplay",
+      "note": "Full screenshot from an existing internal validation session; test banner retained. No montage."
+    },
+    {
+      "file": "gameplay/magia-arcana.webp",
+      "kind": "real_gameplay",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/evidence/alpha01-release/r21_demonio_projeteis_acertando.png",
+          "sha256": "baac9e695f9cf34f072d1a8787e78304ef2ba3e0aa75c2cbd1cc05c029c3d700"
+        }
+      ],
+      "sha256": "bac92fb859eea1336b078dfb3c5bd9f15c5ea2aa26dc0023274a3c8077f939c6",
+      "treatment": "Full 1280 x 720 capture converted to lossless WebP; decoded pixels identical; no crop, removal or composition.",
+      "author": "Existing in-engine validation capture, recorded in the game evidence",
+      "license": "proprietary-internal",
+      "capture_type": "real_gameplay",
+      "note": "Full screenshot from an existing internal validation session; test banner retained. No montage."
+    },
+    {
+      "file": "gameplay/inventario.webp",
+      "kind": "real_gameplay",
+      "source_repository": "Magno-Leopoldo/Neravosk-",
+      "source_commit": "879475e369f9fe2eef5fc6d4e8c943f4e4f96326",
+      "sources": [
+        {
+          "path": "Docs/evidence/alpha01-release/r10_inventario.png",
+          "sha256": "b81521199caa7b0df5604577eeda9f711d85286c12e8728ccaabebc4bb741ace"
+        }
+      ],
+      "sha256": "968ee04c8d91b497e699a22bd2dfe94ba02da3d294007607d0f8c3772f5745a2",
+      "treatment": "Full 1280 x 720 capture converted to lossless WebP; decoded pixels identical; no crop, removal or composition.",
+      "author": "Existing in-engine validation capture, recorded in the game evidence",
+      "license": "proprietary-internal",
+      "capture_type": "real_gameplay",
+      "note": "Full screenshot from an existing internal validation session; test banner retained. No montage."
     }
   ]
 }

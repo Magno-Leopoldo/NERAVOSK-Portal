@@ -1,0 +1,15 @@
+/* Individual integer enlargements of the existing native creature artwork. */
+.bestiary-list{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.creature-card{border:1px solid var(--line);background:linear-gradient(140deg,#172125,#0d151a);min-width:0;display:grid;grid-template-columns:43% minmax(0,1fr);align-items:start}
+.creature-stage{height:255px;display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 60%,var(--creature-glow),transparent 70%);margin-top:25px}
+.catalog-number{position:absolute;left:20px;top:0;font:.65rem var(--sans);letter-spacing:.13em;color:#bcc5c367}
+.creature-stage:after{content:'';position:absolute;bottom:22px;left:20%;right:20%;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);z-index:-1}
+.creature-stage img{image-rendering:pixelated;max-width:none;flex:none;filter:drop-shadow(0 10px 8px #0006)}
+.creature-slime{--creature-glow:#83a74820}.creature-slime img{width:144px;height:112px}
+.creature-wolf{--creature-glow:#a8b6b018}.creature-wolf img{width:192px;height:120px}
+.creature-spirit{--creature-glow:#62cce327}.creature-spirit img{width:128px;height:152px}
+.creature-guardian{--creature-glow:#719cd627}.creature-guardian img{width:232px;height:208px}
+.creature-copy{padding:30px 26px 28px 0;min-width:0}.creature-copy .eyebrow{font-size:.6rem;letter-spacing:.12em;margin-bottom:12px}.creature-copy h3{font-size:1.65rem}.creature-description{font-size:.8rem;color:#c3cbca;margin-top:15px;line-height:1.8}
+.creature-facts{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}.creature-facts>div+div{margin-top:15px}.creature-facts dt{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}.creature-facts dd{font-size:.76rem;line-height:1.8;color:var(--muted)}.art-note{font-size:.65rem;color:var(--gold);margin-top:18px}
+@media(max-width:1100px){.creature-card{grid-template-columns:1fr}.creature-stage{margin-top:12px;height:240px}.creature-copy{padding:0 28px 30px}.creature-copy h3{font-size:1.8rem}}
+@media(max-width:640px){.bestiary-list{grid-template-columns:1fr;gap:20px}.creature-stage{height:235px}.creature-copy{padding:0 25px 28px}.creature-copy h3{font-size:1.85rem}.creature-description{font-size:.85rem}.creature-facts dd{font-size:.82rem}.creature-facts dt{font-size:.65rem}}
